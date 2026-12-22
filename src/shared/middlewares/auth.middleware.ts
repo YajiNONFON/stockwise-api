@@ -19,7 +19,11 @@ export const authMiddleware = (
     throw new UnauthorizedException("No token provided");
   }
 
-  const payload = tokenGenerator.verifyAccessToken(token);
-  req.user = payload;
+  try {
+    req.user = tokenGenerator.verifyAccessToken(token);
+  } catch {
+    throw new UnauthorizedException("Invalid or expired token");
+  }
+
   next();
 };

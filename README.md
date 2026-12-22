@@ -9,6 +9,7 @@
 ![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Render](https://img.shields.io/badge/Deployed_on-Render-46E3B7?style=flat&logo=render&logoColor=white)
+![Supabase](https://img.shields.io/badge/Database-Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 
 ---
 
@@ -60,7 +61,7 @@ Stockwise is a lightweight order management API built for online sellers in fran
 
 **Infrastructure**
 
-- Deployed on Render (Web Service + PostgreSQL)
+- Deployed on Render (Web Service) · Database on Supabase (PostgreSQL)
 - Cloudinary — product photo storage
 - Sentry — real-time error capture
 - Winston — structured JSON logs

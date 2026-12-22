@@ -8,6 +8,8 @@ export default defineConfig({
     seed: "tsx prisma/seed.ts",
   },
   datasource: {
-    url: env("DATABASE_URL"),
+    // Les migrations peuvent utiliser une connexion directe (DIRECT_URL) ;
+    // sinon on utilise la même URL que l'application.
+    url: process.env.DIRECT_URL || env("DATABASE_URL"),
   },
 });
